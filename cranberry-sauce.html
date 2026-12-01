@@ -1,0 +1,91 @@
+<!-- Jason Schmitz - Spiced Cranberry Sauce -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spiced Cranberry Sauce | Schmitz's Family Recipes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cranberry-sauce.js" defer></script>
+  <script src="recipe.js" defer></script>
+</head>
+<body>
+  <header>
+    <p class="siteName"><a href="index.html">Schmitz's Family Recipes</a></p>
+    <h1>Spiced Cranberry Sauce</h1>
+    <nav aria-label="Recipe navigation">
+      <a href="index.html">Home</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#directions">Directions</a>
+      <a href="#groceries">Grocery List</a>
+    </nav>
+  </header>
+  <main>
+    <section id="intro">
+      <img src="cranberry-sauce-ai.jpg" alt="Spiced Cranberry Sauce" width="400">
+      <div>
+        <h2>Desserts</h2>
+        <p>Fresh cranberries simmered with orange, cinnamon, ginger, and a touch of vanilla.  A simple make-ahead side for a holiday meal.</p>
+      </div>
+    </section>
+    <section id="ingredients">
+      <div id="ingredientHeading">
+        <h2>Ingredients</h2>
+        <div id="recipeSize">
+          <button type="button" id="doubleBtn" aria-pressed="false">2x</button>
+          <button type="button" id="tripleBtn" aria-pressed="false">3x</button>
+        </div>
+      </div>
+      <p>Click Add beside an ingredient to put it on your grocery list.  Click Added to take it off again.</p>
+      <p id="sizeMessage">Recipe size: Original</p>
+      <h3>Fruit</h3>
+      <ul id="ingredientList" class="ingredientList"></ul>
+      <h3>Sugar and Spices</h3>
+      <ul id="assemblyList" class="ingredientList"></ul>
+    </section>
+    <section id="directions">
+      <h2>Directions</h2>
+      <ol>
+        <li><strong>Prepare the orange.</strong>  Finely grate 2 tsp of orange zest, avoiding the white pith.  Juice the orange into a measuring cup and add water, if needed, to make ½ cup total liquid.</li>
+        <li><strong>Make the spiced syrup.</strong>  Combine the sugar, orange juice and water, zest, cinnamon stick, ginger, cloves, and salt in a saucepan.  Bring to a boil over medium-high heat, stirring until the sugar dissolves.</li>
+        <li><strong>Add the cranberries.</strong>  Add the sorted cranberries and stir to coat.  Reduce the heat to maintain a steady, uncovered simmer.</li>
+        <li><strong>Thicken.</strong>  Simmer for about 12–15 minutes, stirring occasionally, until the berries pop and the sauce thickens.  Mash some berries with the back of a spoon if you prefer a smoother texture.</li>
+        <li><strong>Finish.</strong>  Remove from the heat and discard the cinnamon stick.  Stir in the vanilla.  The sauce will thicken further as it cools.</li>
+        <li><strong>Chill.</strong>  Transfer to a shallow storage container, cool briefly, and refrigerate covered.  Chill thoroughly before serving.  Do not leave at room temperature for more than 2 hours.</li>
+      </ol>
+      <h3>Kitchen Notes</h3>
+      <p>Make this a day or two ahead to let the orange and spices blend.  Serve chilled or let just the serving portion sit briefly at room temperature.</p>
+      <p class="recipeNote">With 2x or 3x, use the updated ingredient amounts and extra pans as needed.  Cooking times do not automatically double or triple.</p>
+    </section>
+    <section id="groceries">
+      <h2>Grocery List</h2>
+      <p>Selected ingredients appear here and update when you change the recipe size.  Extra items keep the quantity you entered.</p>
+      <p id="groceryCount" role="status">Your grocery list is empty.</p>
+      <div class="listActions">
+        <button type="button" id="clearListBtn" disabled>Clear List</button>
+        <button type="button" id="printListBtn" disabled>Print List</button>
+      </div>
+      <ul id="groceryList"></ul>
+      <h3>Add Extra Items</h3>
+      <form id="groceryForm" name="groceryForm">
+        <label for="extraItem">Item:</label>
+        <input type="text" id="extraItem" name="extraItem">
+        <label for="quantity">Quantity/unit:</label>
+        <input type="text" id="quantity" name="quantity" placeholder="Example: 8 oz">
+        <button type="submit">Add Item</button>
+      </form>
+      <p id="message" role="status"></p>
+      <p class="recipeNote">Your list stays on this page until you leave or reload it.  Nothing is saved.</p>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Recipe navigation">
+      <a href="index.html">Home</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#directions">Directions</a>
+      <a href="#groceries">Grocery List</a>
+    </nav>
+    <p>Schmitz's Family Recipes</p>
+  </footer>
+</body>
+</html>

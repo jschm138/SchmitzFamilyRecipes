@@ -1,0 +1,408 @@
+/* Jason Schmitz - Family Recipes */
+
+body {
+  background-color: #161616;
+  color: #eeeeee;
+  font-family: sans-serif;
+  margin: 20px;
+}
+
+header {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+h1 {
+  color: #f59e42;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #f59e42;
+}
+
+h3 {
+  color: #f59e42;
+}
+
+nav a {
+  background-color: #006b73;
+  border-radius: 4px;
+  color: #ffffff;
+  display: inline-block;
+  margin: 4px;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #00858f;
+}
+
+a {
+  color: #70c9be;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+img {
+  border-radius: 6px;
+  max-width: 100%;
+}
+
+section {
+  background-color: #242424;
+  border: 1px solid #f59e42;
+  border-radius: 6px;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+#intro {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#intro div {
+  flex: 1;
+  margin-left: 20px;
+  min-width: 200px;
+}
+
+#intro h2 {
+  background-color: #f59e42;
+  color: #161616;
+  margin-bottom: 12px;
+  margin-top: 0;
+  padding: 10px;
+}
+
+#intro p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+  margin-top: 0;
+}
+
+#ingredientHeading {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+#recipeSize button {
+  margin-left: 6px;
+}
+
+#recipeSize .selected {
+  background-color: #777777;
+  color: #161616;
+}
+
+li {
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+#ingredientList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+}
+
+#ingredientList li {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  width: 47%;
+}
+
+#ingredientList button {
+  margin-left: 10px;
+}
+
+#assemblyList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+}
+
+#assemblyList li {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  width: 47%;
+}
+
+#assemblyList button {
+  margin-left: 10px;
+}
+
+#groceryList {
+  list-style: none;
+  padding: 0;
+}
+
+#groceryList li {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+#groceryList button {
+  margin-left: 10px;
+}
+
+label {
+  margin-right: 6px;
+}
+
+input {
+  background-color: #333333;
+  border: 1px solid #777777;
+  border-radius: 4px;
+  color: #ffffff;
+  margin-bottom: 10px;
+  margin-right: 6px;
+  padding: 8px;
+}
+
+button {
+  background-color: #f59e42;
+  border: none;
+  border-radius: 4px;
+  color: #161616;
+  cursor: pointer;
+  padding: 8px 12px;
+}
+
+button:hover {
+  background-color: #ffc078;
+}
+
+.removeBtn {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.removeBtn:hover {
+  background-color: #bd2130;
+}
+
+footer {
+  color: #bbbbbb;
+  margin-top: 25px;
+  text-align: center;
+}
+
+.siteName {
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 0;
+}
+
+.siteName a {
+  text-decoration: none;
+}
+
+.servings {
+  color: #70c9be;
+  font-weight: bold;
+}
+
+.recipeNote {
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.ingredientList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+}
+
+.ingredientList li {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  width: 47%;
+}
+
+.ingredientList button {
+  flex-shrink: 0;
+  margin-left: 10px;
+}
+
+#intro img {
+  height: auto;
+  object-fit: cover;
+}
+
+#intro div:first-child {
+  margin-left: 0;
+}
+
+.recipeCards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.recipeCard {
+  background-color: #303030;
+  border: 1px solid #555555;
+  border-radius: 6px;
+  box-sizing: border-box;
+  color: #eeeeee;
+  flex: 1 1 250px;
+  padding: 20px;
+  text-decoration: none;
+}
+
+.recipeCard:hover {
+  border-color: #f59e42;
+}
+
+.recipeCard h3 {
+  margin-top: 0;
+}
+
+.recipeCard p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.recipeCard .openRecipe {
+  color: #70c9be;
+  font-weight: bold;
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible {
+  outline: 3px solid #70c9be;
+  outline-offset: 3px;
+}
+
+@media (max-width: 650px) {
+  body {
+    margin: 12px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  nav a {
+    padding: 10px 12px;
+  }
+
+  #intro div {
+    flex-basis: 100%;
+    margin-left: 0;
+    margin-top: 16px;
+    min-width: 0;
+  }
+
+  #intro img {
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .ingredientList li, #ingredientList li, #assemblyList li {
+    width: 100%;
+  }
+
+  #groceryForm label {
+    display: block;
+  }
+
+  #groceryForm input {
+    box-sizing: border-box;
+    width: 100%;
+  }
+}
+
+.addBtn.selected {
+  background-color: #777777;
+  color: #ffffff;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.listActions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.recipeCard img {
+  height: 170px;
+  margin-bottom: 16px;
+  object-fit: cover;
+  width: 100%;
+}
+
+#searchRecipes {
+  box-sizing: border-box;
+  display: block;
+  margin-top: 10px;
+  max-width: 100%;
+  width: 450px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media print {
+  body {
+    background-color: #ffffff;
+    color: #000000;
+    margin: 0;
+  }
+
+  body > header, footer, main > section:not(#groceries),
+  #groceries > p, #groceries > h3, #groceryForm,
+  .listActions, .removeBtn {
+    display: none;
+  }
+
+  #groceries {
+    background-color: #ffffff;
+    border: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  #groceries h2 {
+    color: #000000;
+  }
+
+  #groceryList li {
+    break-inside: avoid;
+    display: list-item;
+    margin-left: 20px;
+  }
+
+  #groceryList {
+    list-style: square;
+  }
+}

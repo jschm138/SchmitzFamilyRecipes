@@ -1,0 +1,161 @@
+<!-- Jason Schmitz - Birria Taco Night -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Birria Taco Night | Schmitz's Family Recipes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="birria.js" defer></script>
+  <script src="recipe.js" defer></script>
+</head>
+<body>
+  <header>
+    <p class="siteName"><a href="index.html">Schmitz's Family Recipes</a></p>
+    <h1>Birria Taco Night</h1>
+    <nav aria-label="Recipe navigation">
+      <a href="index.html">Home</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#directions">Directions</a>
+      <a href="#groceries">Grocery List</a>
+    </nav>
+  </header>
+  <main>
+    <section id="intro">
+      <img src="birria-tacos.jpg" alt="Jason’s homemade birria tacos" width="400" height="400">
+      <div>
+        <h2>A Family Favorite</h2>
+        <p>Cooking for my family is something I truly enjoy, and birria tacos have become one of our favorite meals.  I love experimenting with recipes and making little changes until I find what works best for us.  This is my take on birria tacos, adapted from a recipe by Joshua Weissman.</p>
+        <p>The beef takes a few hours to cook, but the tender meat, gooey cheese, and crispy tortillas make it well worth the wait.  We serve the tacos with warm consomme for dipping, fresh lime wedges, Mexican rice, and refried beans on the side.  It is a meal we all look forward to, and one that I have spent a lot of time perfecting.</p>
+        <p>I created this page to bring my recipe and directions together in one convenient place.  When you are ready to plan your next taco night, use the Add buttons beside the ingredients to build your grocery list.  I hope your family enjoys these birria tacos as much as mine does!</p>
+      </div>
+    </section>
+    <section id="ingredients">
+      <div id="ingredientHeading">
+        <h2>Ingredients</h2>
+        <div id="recipeSize">
+          <button type="button" id="doubleBtn" aria-pressed="false">2x</button>
+          <button type="button" id="tripleBtn" aria-pressed="false">3x</button>
+        </div>
+      </div>
+      <p>Click Add beside an ingredient to put it on your grocery list.  Click Added to take it off again.</p>
+      <p id="sizeMessage">Recipe size: Original</p>
+      <h3>Beef and Consomme</h3>
+      <ul id="ingredientList" class="ingredientList"></ul>
+      <h3>Taco Assembly</h3>
+      <ul id="assemblyList" class="ingredientList"></ul>
+    </section>
+    <section id="directions">
+      <h2>Directions</h2>
+
+      <h3>Beef and Consomme</h3>
+
+      <ol>
+        <li>
+          Prepare and sear the beef. Cut the chuck roast into chunks and
+          trim away as much fat as possible. Season all sides generously
+          with salt and black pepper. Heat a large, heavy-bottomed pot or
+          Dutch oven over medium-high heat and add enough neutral oil to
+          lightly coat the bottom. Working in batches, sear the beef until
+          browned on all sides, then transfer it to a bowl.
+        </li>
+        <li>
+          Soften and blend the chiles. While the beef sears, remove the
+          stems and seeds from the guajillo chiles and rinse them. Bring
+          a medium saucepan of water to a boil, turn off the heat, and add
+          the chiles. Steep for about 5 minutes, until softened. Transfer
+          the chiles to a blender and add the onion, garlic, chipotles in
+          adobo, tomato paste, and vinegar. Blend on high until smooth.
+        </li>
+        <li>
+          Make the spice mixture. In a medium bowl, combine the chicken
+          bouillon powder, black pepper, white pepper, beef bouillon powder,
+          brown sugar, paprika, oregano, thyme, cloves, cinnamon, salt,
+          cumin, and bay leaves. If using Better Than Bouillon paste
+          instead of powder, add it to the blender with the chiles or
+          directly to the pot when adding the water.
+        </li>
+        <li>
+          Simmer and skim the beef. Return all the seared beef to the pot
+          and add just enough water to cover it. Bring to a boil over
+          medium-high heat. Use a skimmer or large spoon to remove
+          impurities from the surface until no more rise to the top.
+        </li>
+        <li>
+          Braise until tender. Add the blended chile mixture, spice
+          mixture, and oil to the simmering beef. Mix thoroughly, reduce
+          the heat to low, cover, and braise for about 3½ hours, until the
+          meat is fall-apart tender. Turn off the heat and let the beef
+          rest for 15–20 minutes. Skim as much fat as possible from the
+          surface and reserve it in a small bowl.
+        </li>
+        <li>
+          Finish the meat and consomme. Transfer the beef to a large
+          cutting board and chop it into bite-sized pieces. Season the
+          meat to taste with some braising liquid and additional salt,
+          if needed. Taste the braising liquid, add salt if needed, and
+          keep it warm for serving.
+        </li>
+      </ol>
+
+      <h3>Taco Assembly</h3>
+
+      <ol>
+        <li>
+          Dip a flour tortilla in the reserved braising fat.
+        </li>
+        <li>
+          Toast it briefly on a flat-top griddle or cast-iron pan over
+          medium heat, until lightly charred and warmed through.
+        </li>
+        <li>
+          Spread braised beef over half of the tortilla and top it with
+          shredded cheese.
+        </li>
+        <li>
+          Fold the empty half over the filling to form a taco.
+        </li>
+        <li>
+          Continue browning the taco, flipping it so both sides cook
+          evenly and the cheese melts.
+        </li>
+        <li>
+          Repeat for as many tacos as desired. Serve with lime wedges
+          and a ramekin of warm consomme topped with chopped red onion
+          and cilantro.
+        </li>
+      </ol>
+      <p class="recipeNote">Directions describe the original batch.  With 2x or 3x, use the updated ingredient amounts and extra pans as needed.  Cooking times do not automatically double or triple.</p>
+    </section>
+    <section id="groceries">
+      <h2>Grocery List</h2>
+      <p>Selected ingredients appear here and update when you change the recipe size.  Extra items keep the quantity you entered.</p>
+      <p id="groceryCount" role="status">Your grocery list is empty.</p>
+      <div class="listActions">
+        <button type="button" id="clearListBtn" disabled>Clear List</button>
+        <button type="button" id="printListBtn" disabled>Print List</button>
+      </div>
+      <ul id="groceryList"></ul>
+      <h3>Add Extra Items</h3>
+      <form id="groceryForm" name="groceryForm">
+        <label for="extraItem">Item:</label>
+        <input type="text" id="extraItem" name="extraItem">
+        <label for="quantity">Quantity/unit:</label>
+        <input type="text" id="quantity" name="quantity" placeholder="Example: 8 oz">
+        <button type="submit">Add Item</button>
+      </form>
+      <p id="message" role="status"></p>
+      <p class="recipeNote">Your list stays on this page until you leave or reload it.  Nothing is saved.</p>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Recipe navigation">
+      <a href="index.html">Home</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#directions">Directions</a>
+      <a href="#groceries">Grocery List</a>
+    </nav>
+    <p>Photo by Jason Schmitz</p>
+  </footer>
+</body>
+</html>

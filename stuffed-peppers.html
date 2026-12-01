@@ -1,0 +1,89 @@
+<!-- Jason Schmitz - Stuffed Peppers -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stuffed Peppers | Schmitz's Family Recipes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="stuffed-peppers.js" defer></script>
+  <script src="recipe.js" defer></script>
+</head>
+<body>
+  <header>
+    <p class="siteName"><a href="index.html">Schmitz's Family Recipes</a></p>
+    <h1>Stuffed Peppers</h1>
+    <nav aria-label="Recipe navigation">
+      <a href="index.html">Home</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#directions">Directions</a>
+      <a href="#groceries">Grocery List</a>
+    </nav>
+  </header>
+  <main>
+    <section id="intro">
+      <img src="stuffed-peppers-ai.jpg" alt="Stuffed Peppers" width="400">
+      <div>
+        <h2>Main Dishes</h2>
+        <p>Bell pepper halves packed with beef, cooked rice, herbs, and Pecorino Romano, baked in tomato sauce with a splash of wine and melted mozzarella.</p>
+      </div>
+    </section>
+    <section id="ingredients">
+      <div id="ingredientHeading">
+        <h2>Ingredients</h2>
+        <div id="recipeSize">
+          <button type="button" id="doubleBtn" aria-pressed="false">2x</button>
+          <button type="button" id="tripleBtn" aria-pressed="false">3x</button>
+        </div>
+      </div>
+      <p>Click Add beside an ingredient to put it on your grocery list.  Click Added to take it off again.</p>
+      <p id="sizeMessage">Recipe size: Original</p>
+      <h3>Peppers and Filling</h3>
+      <ul id="ingredientList" class="ingredientList"></ul>
+      <h3>Tomato Sauce and Pan Liquid</h3>
+      <ul id="assemblyList" class="ingredientList"></ul>
+    </section>
+    <section id="directions">
+      <h2>Directions</h2>
+      <ol>
+        <li><strong>Parboil the peppers.</strong>  Bring a large pot of salted water to a boil.  Submerge the pepper halves for 7–8 minutes until slightly flexible but still able to hold their shape.  Drain and cool on paper towels.  Lightly season the insides with some of the measured salt.</li>
+        <li><strong>Make the sauce.</strong>  Whisk the tomato paste into the chicken broth until smooth.  Add tomato puree, Worcestershire sauce, and the sauce’s oregano or garlic powder.  Set aside.</li>
+        <li><strong>Brown the beef.</strong>  Heat 2 tbsp of the measured olive oil in a large skillet over medium-high heat.  Add the beef and cook until browned, breaking it into small crumbles.  Stir in the garlic for 2 minutes, then remove from the heat.</li>
+        <li><strong>Mix the filling.</strong>  Stir the cooked rice, Pecorino Romano, parsley, basil, oregano, pepper flakes, paprika, MSG, and remaining measured salt into the beef.  Add the beef stock and about one-third of the prepared sauce and mix until evenly combined.</li>
+        <li><strong>Fill the peppers.</strong>  Spread some remaining sauce in a baking dish large enough for 8 pepper halves.  Divide the filling among the halves and arrange upright.  Pour the remaining sauce around them and add the wine to the bottom of the dish.</li>
+        <li><strong>Bake.</strong>  Top with mozzarella and the remaining olive oil.  Cover tightly with foil and bake at 375°F for 25 minutes.  Uncover and bake about 15 minutes more, until the peppers are tender, the filling is hot, and the cheese is golden.</li>
+      </ol>
+      <p class="recipeNote">Directions describe the original batch.  With 2x or 3x, use the updated ingredient amounts and extra pans as needed.  Cooking times do not automatically double or triple.</p>
+    </section>
+    <section id="groceries">
+      <h2>Grocery List</h2>
+      <p>Selected ingredients appear here and update when you change the recipe size.  Extra items keep the quantity you entered.</p>
+      <p id="groceryCount" role="status">Your grocery list is empty.</p>
+      <div class="listActions">
+        <button type="button" id="clearListBtn" disabled>Clear List</button>
+        <button type="button" id="printListBtn" disabled>Print List</button>
+      </div>
+      <ul id="groceryList"></ul>
+      <h3>Add Extra Items</h3>
+      <form id="groceryForm" name="groceryForm">
+        <label for="extraItem">Item:</label>
+        <input type="text" id="extraItem" name="extraItem">
+        <label for="quantity">Quantity/unit:</label>
+        <input type="text" id="quantity" name="quantity" placeholder="Example: 8 oz">
+        <button type="submit">Add Item</button>
+      </form>
+      <p id="message" role="status"></p>
+      <p class="recipeNote">Your list stays on this page until you leave or reload it.  Nothing is saved.</p>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Recipe navigation">
+      <a href="index.html">Home</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#directions">Directions</a>
+      <a href="#groceries">Grocery List</a>
+    </nav>
+    <p>Schmitz's Family Recipes</p>
+  </footer>
+</body>
+</html>

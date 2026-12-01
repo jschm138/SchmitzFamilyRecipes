@@ -1,0 +1,91 @@
+<!-- Jason Schmitz - Creamy Potato Soup -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creamy Potato Soup | Schmitz's Family Recipes</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="potato-soup.js" defer></script>
+  <script src="recipe.js" defer></script>
+</head>
+<body>
+  <header>
+    <p class="siteName"><a href="index.html">Schmitz's Family Recipes</a></p>
+    <h1>Creamy Potato Soup</h1>
+    <nav aria-label="Recipe navigation">
+      <a href="index.html">Home</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#directions">Directions</a>
+      <a href="#groceries">Grocery List</a>
+    </nav>
+  </header>
+  <main>
+    <section id="intro">
+      <img src="potato-soup.png" alt="Creamy potato soup in Jason’s red bowl" width="400">
+      <div>
+        <h2>Soups</h2>
+        <p>A rich potato soup with sweet onions, cream, and herbs, served with a choice of toppings.  The soup base is pork-free; bacon stays on the side.</p>
+      </div>
+    </section>
+    <section id="ingredients">
+      <div id="ingredientHeading">
+        <h2>Ingredients</h2>
+        <div id="recipeSize">
+          <button type="button" id="doubleBtn" aria-pressed="false">2x</button>
+          <button type="button" id="tripleBtn" aria-pressed="false">3x</button>
+        </div>
+      </div>
+      <p>Click Add beside an ingredient to put it on your grocery list.  Click Added to take it off again.</p>
+      <p id="sizeMessage">Recipe size: Original</p>
+      <h3>Soup Base</h3>
+      <ul id="ingredientList" class="ingredientList"></ul>
+      <h3>Seasonings</h3>
+      <ul id="assemblyList" class="ingredientList"></ul>
+      <h3>Optional Toppings and Sides</h3>
+      <ul id="ingredientList3" class="ingredientList"></ul>
+    </section>
+    <section id="directions">
+      <h2>Directions</h2>
+      <ol>
+        <li><strong>Cook the potatoes.</strong>  Combine the potatoes, water, chicken base, and bay leaves in a large stockpot.  Bring to a boil, reduce to a steady simmer, and cook for about 15 minutes until the potatoes are fork-tender.</li>
+        <li><strong>Cook the onions.</strong>  Meanwhile, melt the butter in a skillet over medium heat.  Add the onions, garlic powder, onion powder, thyme, celery seed, and paprika.  Cook, stirring, until deeply softened.</li>
+        <li><strong>Divide the onions.</strong>  Add about three-quarters of the onions to the potato pot.  Leave the rest in the skillet and cook over medium-high heat until browned and caramelized.  Set them aside as a topping.</li>
+        <li><strong>Add the cream and herbs.</strong>  Reduce the soup to low heat.  Stir in the cream, sour cream, Worcestershire sauce, MSG, nutmeg, and parsley.  Remove and discard the bay leaves.</li>
+        <li><strong>Thicken.</strong>  Simmer gently for about 5 minutes.  Mash roughly half the potatoes in the pot with a potato masher, leaving the rest chunky.</li>
+        <li><strong>Season and serve.</strong>  Taste and add salt and pepper a little at a time.  Serve in warm bowls with the caramelized onions, other toppings, and rolls.  Keep any bacon separate from the pork-free soup.</li>
+      </ol>
+      <p class="recipeNote">Directions describe the original batch.  With 2x or 3x, use the updated ingredient amounts and extra pans as needed.  Cooking times do not automatically double or triple.</p>
+    </section>
+    <section id="groceries">
+      <h2>Grocery List</h2>
+      <p>Selected ingredients appear here and update when you change the recipe size.  Extra items keep the quantity you entered.</p>
+      <p id="groceryCount" role="status">Your grocery list is empty.</p>
+      <div class="listActions">
+        <button type="button" id="clearListBtn" disabled>Clear List</button>
+        <button type="button" id="printListBtn" disabled>Print List</button>
+      </div>
+      <ul id="groceryList"></ul>
+      <h3>Add Extra Items</h3>
+      <form id="groceryForm" name="groceryForm">
+        <label for="extraItem">Item:</label>
+        <input type="text" id="extraItem" name="extraItem">
+        <label for="quantity">Quantity/unit:</label>
+        <input type="text" id="quantity" name="quantity" placeholder="Example: 8 oz">
+        <button type="submit">Add Item</button>
+      </form>
+      <p id="message" role="status"></p>
+      <p class="recipeNote">Your list stays on this page until you leave or reload it.  Nothing is saved.</p>
+    </section>
+  </main>
+  <footer>
+    <nav aria-label="Recipe navigation">
+      <a href="index.html">Home</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#directions">Directions</a>
+      <a href="#groceries">Grocery List</a>
+    </nav>
+    <p>Photo by Jason Schmitz</p>
+  </footer>
+</body>
+</html>
